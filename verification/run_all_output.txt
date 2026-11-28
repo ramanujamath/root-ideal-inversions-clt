@@ -1,0 +1,55 @@
+== check_model.py
+A1: |W| = 2, 2 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 1 nonempty subsets.
+A2: |W| = 6, 5 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 7 nonempty subsets.
+A3: |W| = 24, 14 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 63 nonempty subsets.
+A4: |W| = 120, 42 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 1023 nonempty subsets.
+A5: |W| = 720, 132 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 131 nonempty ideals.
+B1: |W| = 2, 2 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 1 nonempty subsets.
+B2: |W| = 8, 6 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 15 nonempty subsets.
+B3: |W| = 48, 20 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 511 nonempty subsets.
+B4: |W| = 384, 70 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 69 nonempty ideals.
+C1: |W| = 2, 2 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 1 nonempty subsets.
+C2: |W| = 8, 6 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 15 nonempty subsets.
+C3: |W| = 48, 20 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 511 nonempty subsets.
+C4: |W| = 384, 70 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 69 nonempty ideals.
+D4: |W| = 192, 50 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 4095 nonempty subsets.
+D5: |W| = 1920, 182 ideals; Lemma 2.1 law identity holds; (7)-(8) hold for all 181 nonempty ideals.
+Remark 3.2: selecting e_j - e_1 (2 <= j <= n) gives X uniform on {0,...,n-1} (n <= 7).
+   (3 s)
+
+== check_kernels.py
+(9)-(10): E g^2 = 1/12, E z^2 = 1/4, E gz = -1/8, E h^2 = E k^2 = 1/12, E hk = 0 (exact); h, k canonical; decomposition (11) holds at 300 random rational points; b^2 - 3bs + 3s >= (b^2 + s)/6.
+   (0 s)
+
+== check_graph.py
+Lemma 4.1: M^3 <= (9/2) S B for 2134004 ordered graphs (all on <= 7 vertices, plus random).
+Lemma 4.2 / Proposition 4.3 on 130469 classical ideals: (22) holds, Gamma_J is simple, spans as stated; min M/r^2 = 0.245 (>= 1/32); max r^5/(m2 B) = 17.58 (<= 18*32^3); delta <= 2r; max (delta+1)^2/v^(4/5) = 39.41.
+   (14 s)
+
+== check_martingale.py
+A9 ideal of size 36: v =  23.000, mean Q =  23.106, Var Q =  13.040 (bound  51520.0), sum E D^4 =  181.41 (bound   1863.0)
+A9 ideal of size  6: v =   1.500, mean Q =   1.499, Var Q =   0.060 (bound    264.0), sum E D^4 =    0.96 (bound     13.5)
+A9 ideal of size 32: v =  14.667, mean Q =  14.692, Var Q =   6.275 (bound  32853.3), sum E D^4 =   65.80 (bound   1188.0)
+A9 ideal of size 20: v =   4.333, mean Q =   4.360, Var Q =   1.018 (bound   5616.0), sum E D^4 =    6.81 (bound    212.3)
+B6 ideal of size 36: v =  29.833, mean Q =  30.077, Var Q =  97.311 (bound 102626.7), sum E D^4 =  441.03 (bound   3609.8)
+B6 ideal of size  2: v =   0.500, mean Q =   0.500, Var Q =   0.006 (bound     28.0), sum E D^4 =    0.15 (bound      2.0)
+B6 ideal of size 12: v =   3.500, mean Q =   3.500, Var Q =   2.030 (bound   3220.0), sum E D^4 =    8.94 (bound    126.0)
+B6 ideal of size 15: v =   3.083, mean Q =   3.044, Var Q =   1.421 (bound   3996.0), sum E D^4 =    5.08 (bound    151.1)
+C6 ideal of size 36: v =  29.833, mean Q =  29.883, Var Q =  96.131 (bound 102626.7), sum E D^4 =  434.70 (bound   3609.8)
+C6 ideal of size 10: v =   1.667, mean Q =   1.671, Var Q =   0.168 (bound   1533.3), sum E D^4 =    1.36 (bound     60.0)
+C6 ideal of size 19: v =   5.333, mean Q =   5.337, Var Q =   5.618 (bound  11946.7), sum E D^4 =   15.34 (bound    432.0)
+C6 ideal of size 12: v =   1.833, mean Q =   1.819, Var Q =   0.270 (bound   1686.7), sum E D^4 =    2.10 (bound     66.0)
+D6 ideal of size 30: v =  20.833, mean Q =  20.820, Var Q =  60.194 (bound  71666.7), sum E D^4 =  262.39 (bound   2520.8)
+D6 ideal of size  7: v =   1.917, mean Q =   1.926, Var Q =   0.134 (bound   1165.3), sum E D^4 =    2.12 (bound     47.9)
+D6 ideal of size 18: v =   4.000, mean Q =   3.960, Var Q =   2.537 (bound   6944.0), sum E D^4 =    8.51 (bound    256.0)
+D6 ideal of size  2: v =   0.333, mean Q =   0.333, Var Q =   0.005 (bound     58.7), sum E D^4 =    0.09 (bound      3.0)
+   (5 s)
+
+== check_exceptional.py
+G2: |W| = 12, 7 nonempty ideals; E X = m/2, symmetric law, (27) holds; min Var/m = 0.0833, max E|X-m/2|^4/Var^(9/5) = 4.1930.
+F4: |W| = 1152, 104 nonempty ideals; E X = m/2, symmetric law, (27) holds; min Var/m = 0.1000, max E|X-m/2|^4/Var^(9/5) = 5.3347.
+E6: |W| = 51840, 832 nonempty ideals; E X = m/2, symmetric law, (27) holds; min Var/m = 0.1042, max E|X-m/2|^4/Var^(9/5) = 5.5384.
+Classical coordinates of Section 2 and Cartan-matrix posets agree (ideal counts by size).
+   (21 s)
+
+All checks passed.
